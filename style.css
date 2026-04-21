@@ -1,0 +1,10 @@
+html {
+    overflow: hidden;
+}
+
+div#game {
+    --size: min(80svh, 80svw);
+    margin-inline: auto;
+    width: var(--size);
+    height: var(--size);
+}
