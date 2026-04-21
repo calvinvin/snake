@@ -1,6 +1,6 @@
-import * as Game from "/scripts/game.js";
-import * as View from "/scripts/view.js";
-import * as Controller from "/scripts/controller.js";
+import * as Game from "./scripts/game.js";
+import * as View from "./scripts/view.js";
+import * as Controller from "./scripts/controller.js";
 
 const game = new Game.Game();
 const view = new View.View(game);
